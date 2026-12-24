@@ -1,78 +1,98 @@
 @import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
 
 @theme {
-  /* Page & Surface */
-  --color-page: #fafafa;
-  --color-surface: #ffffff;
+  --font-sans: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
-  /* Neutral scale */
-  --color-neutral-50: #f8fafc;
-  --color-neutral-100: #f1f5f9;
-  --color-neutral-200: #e2e8f0;
-  --color-neutral-300: #cbd5e1;
-  --color-neutral-400: #94a3b8;
-  --color-neutral-500: #64748b;
-  --color-neutral-600: #475569;
-  --color-neutral-700: #334155;
-  --color-neutral-800: #1e293b;
-  --color-neutral-900: #0f172a;
+  --color-ink: #111111;
+  --color-paper: #ffffff;
+  --color-mist: #f0f0ee;
+  --color-muted: #5c5c5c;
 
-  /* Accent */
-  --color-accent: #1e40af;
+  /* One field per subject: the page is made of these, edge to edge. */
+  --color-signal: #ff5a1f;
+  --color-cardina: #4f46e5;
+  --color-metro: #ffcd00;
+
+  /* Auralis keeps the palette of the desktop app itself. */
+  --color-night: #0b0d11;
+  --color-panel: #12161c;
+  --color-grid: #1a2028;
+  --color-trace: #4fd1e8;
+  --color-fog: #9aa3b2;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
+@layer base {
+  html {
+    /* Shows when the page is pulled past its top or bottom edge. */
+    background: var(--color-signal);
+    scroll-behavior: smooth;
+    /* Keeps focused controls clear of the nav bar, top or bottom. */
+    scroll-padding-block: 4.5rem;
+  }
+
+  /* The bar takes the colour of the section, which can start at the very top. */
+  main > section {
+    scroll-margin-top: -4.5rem;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
 }
 
-::-webkit-scrollbar-track {
-  background: var(--color-neutral-100);
+/* Wide cut of Archivo, close to the drawn letters of the hero. */
+@utility display {
+  font-stretch: 125%;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--color-neutral-300);
-  border-radius: 3px;
+@utility gutter {
+  padding-inline: max(1.25rem, 4vw);
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: var(--color-neutral-400);
-}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
-/* Smooth scroll */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Selection color */
-::selection {
-  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
-  color: var(--color-neutral-800);
-}
-
-/* Global text antialiasing */
-body {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  font-family:
-    'Inter',
-    system-ui,
-    -apple-system,
-    sans-serif;
-  background: var(--color-page);
-  color: var(--color-neutral-800);
-}
-
-/* Subtle shadow utility */
-.shadow-soft {
-  box-shadow:
-    0 1px 3px rgba(0, 0, 0, 0.04),
-    0 4px 12px rgba(0, 0, 0, 0.06);
-}
-
-/* Glass effect utility (light) */
-.glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

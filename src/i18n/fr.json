@@ -1,195 +1,77 @@
 {
   "nav": {
-    "home": "Accueil",
-    "about": "À Propos",
+    "label": "Navigation principale",
     "projects": "Projets",
-    "experience": "Parcours",
-    "contact": "Contact"
+    "path": "Parcours",
+    "contact": "Contact",
+    "switch_language": "English",
+    "skip": "Aller au contenu"
   },
   "hero": {
-    "subtitle": "Développeur Full-Stack · Passionné d'IA",
-    "bio": "Diplômé d'un BUT Informatique. Je développe en React et en Symfony, j'administre mes propres serveurs et je travaille les modèles d'IA en local. Objectif : une alternance en développement full-stack pour mon cycle ingénieur à l'Efrei.",
-    "cta_projects": "Voir mes projets",
-    "cta_contact": "Me contacter"
-  },
-  "about": {
-    "title": "À propos",
-    "who_title": "Qui suis-je",
-    "who_subtitle": "Développeur full-stack & autodidacte",
-    "bio_p1": "Diplômé d'un BUT Informatique. La formation m'a donné les bases du développement web ; le reste vient d'un besoin constant de",
-    "bio_do": "\"faire\"",
-    "bio_p1_end": ". En autodidacte, je déploie mes propres serveurs, j'explore les modèles d'IA locaux avec Ollama et je m'intéresse de près aux marchés financiers.",
-    "bio_p2_start": "Je cherche actuellement une",
-    "bio_p2_strong": "alternance en développement full-stack en région parisienne",
-    "bio_p2_end": "pour mon cycle ingénieur à l'Efrei, en majeure Logiciels et Systèmes d'information.",
-    "based_in": "Basé en",
-    "location": "Île-de-France",
-    "location_detail": "Région Parisienne (91) · Permis B",
-    "skills_devops": "DevOps & Outils",
-    "interests_title": "Centres d'intérêt",
-    "passions": [
-      {
-        "emoji": "🤖",
-        "label": "Intelligence Artificielle",
-        "desc": "Veille sur l'IA générative, modèles locaux avec Ollama"
-      },
-      {
-        "emoji": "🎵",
-        "label": "Musique",
-        "desc": "Bénévole Solectro (Festy'Chant), composition synthétiseur"
-      },
-      {
-        "emoji": "🎬",
-        "label": "Vidéo",
-        "desc": "Réalisation et montage vidéo, cinéma"
-      },
-      {
-        "emoji": "📈",
-        "label": "Finance",
-        "desc": "Cryptomonnaies et finance traditionnelle"
-      }
-    ]
+    "role": "Développeur full-stack",
+    "intro": "En alternance chez Eurekles et en cycle ingénieur à l'Efrei. À côté, je construis les outils qui me manquent : un éditeur de MCD, un analyseur audio en Rust, un réveil pour le métro.",
+    "cta_projects": "Essayer mes projets",
+    "cta_contact": "M'écrire",
+    "sound_on": "Couper le son des lettres",
+    "sound_off": "Activer le son des lettres"
   },
   "projects": {
     "title": "Projets",
-    "visit_site": "Voir le site",
-    "items": [
+    "intro": "Les trois premiers se manipulent ici même, sans rien installer.",
+    "visit": "Ouvrir",
+    "source": "Code source",
+    "cardina": {
+      "title": "Cardina",
+      "tagline": "On dessine le modèle, le SQL suit.",
+      "description": "Un éditeur de MCD Merise et de diagrammes UML dans le navigateur, sans compte. Il déduit le MLD et le script SQL en expliquant la règle appliquée à chaque table. Les règles vivent dans une couche TypeScript pure, couverte par plus de 800 tests, et un serveur MCP les ouvre aux assistants IA.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "React Flow",
+        "Zustand",
+        "Vitest",
+        "MCP"
+      ]
+    },
+    "auralis": {
+      "title": "Auralis",
+      "tagline": "Voir ce que jouent mes synthés.",
+      "description": "Une application de bureau en Rust qui analyse le son en temps réel : spectre, spectrogramme, oscilloscope, accordeur, LUFS et image stéréo. Le thread audio n'alloue rien et ne prend aucun verrou, le dessin passe par le GPU. Disponible pour Windows, macOS et Linux.",
+      "stack": ["Rust", "wgpu", "WGSL", "egui", "cpal", "FFT"]
+    },
+    "somnibus": {
+      "title": "Somnibus",
+      "tagline": "Dormir dans le métro sans rater son arrêt.",
+      "description": "Une application mobile qui sonne ou vibre avant l'arrêt où l'on descend. Le GPS ou le réseau mobile donnent la position, le géorepérage natif relance l'app si le système l'a tuée, et une alarme programmée sert de dernier filet. Aucun compte, aucun serveur.",
+      "stack": ["React Native", "Expo", "TypeScript", "Swift", "Kotlin"]
+    },
+    "more_title": "Et aussi",
+    "more": [
       {
-        "title": "Cardina",
-        "description": "Outil de modélisation de données en ligne : on dessine un MCD en notation Merise, l'application en dérive le MLD, le script SQL et le diagramme de classes UML, en affichant la règle de passage derrière chaque table. Conçu pour les étudiants qui apprennent Merise, sans installation ni compte. Les règles de dérivation vivent dans une couche domaine en TypeScript pur, couverte par 278 tests."
+        "title": "Treasurely",
+        "description": "Des chasses au trésor en équipe dans une PWA, avec des énigmes à résoudre sur le terrain par QR code ou GPS. Commencé à quatre à l'IUT, poursuivi seul.",
+        "note": "Hors ligne.",
+        "stack": "React, Redux Toolkit, Symfony, PWA"
       },
       {
         "title": "Caudy",
-        "description": "Site vitrine de ma micro-entreprise, encore en développement. Deux activités : développement web et dépannage informatique, pour les entreprises et les particuliers de l'Essonne. Formulaire de contact en Server Action et référencement local."
+        "description": "Ma micro-entreprise. Je conçois, développe et héberge des sites et des applications pour des entreprises.",
+        "note": "",
+        "stack": "Next.js, TypeScript, Tailwind CSS"
       },
       {
-        "title": "Treasurely",
-        "description": "Application web progressive (PWA) pour créer et rejoindre des chasses au trésor, utilisable hors connexion : état Redux, service worker et cache applicatif."
+        "title": "Labyrinthes",
+        "description": "Générer des labyrinthes parfaits (Sidewinder, Wilson, fusion de chemins), puis en sortir. Projet d'IUT.",
+        "note": "",
+        "stack": "Python, Jupyter"
       },
       {
-        "title": "Rusk Records",
-        "description": "Site vitrine pour un label de musique indépendant. Présentation des artistes, services et sons du label."
-      },
-      {
-        "title": "Portfolio",
-        "description": "Le site que vous consultez. Layout bento, fond animé en canvas et système de particules interactif."
-      },
-      {
-        "title": "SAÉ Labyrinthe",
-        "description": "Projet universitaire : résolution algorithmique de labyrinthes avec visualisation interactive."
-      },
-      {
-        "title": "SAÉ Puissance 4",
-        "description": "Implémentation du jeu Puissance 4 avec intelligence artificielle, projet de première année."
+        "title": "Puissance 4",
+        "description": "À deux, ou contre un ordinateur qui joue au hasard. Mon premier projet d'IUT.",
+        "note": "",
+        "stack": "Python, Pygame"
       }
     ]
-  },
-  "experience": {
-    "title": "Parcours",
-    "pro_title": "Expériences professionnelles",
-    "edu_title": "Formation",
-    "autodidact_title": "Autodidacte",
-    "autodidact_desc": "Aucun de ces projets ne faisait partie du cursus.",
-    "autodidact_projects": [
-      {
-        "title": "OpenClaw",
-        "desc": "Déploiement d’un serveur pour exécuter OpenClaw, un assistant IA open-source self-hosted."
-      },
-      {
-        "title": "Rig de minage",
-        "desc": "Création de plusieurs rigs de minage. Gestion d'un parc de minage. Analyse des marchés."
-      },
-      {
-        "title": "Gestion de serveurs",
-        "desc": "Développement d'un panel de gestion (Pterodactyl) sur mon VPS."
-      },
-      {
-        "title": "Création de serveurs de jeux",
-        "desc": "Installation et configuration de serveurs pour Minecraft, Garry's Mod, BeamMP, etc."
-      },
-      {
-        "title": "Réalisation d'un NAS",
-        "desc": "Mise en place d'un système de stockage avec TrueNAS."
-      },
-      {
-        "title": "Projets Raspberry Pi",
-        "desc": "Développement de divers projets, dont un bot d'analyse de promotion UberEats."
-      },
-      {
-        "title": "Interface de monitoring",
-        "desc": "Création d'une interface de suivi de performances avec Grafana."
-      }
-    ],
-    "autodidact_joke": "",
-    "jobs": [
-      {
-        "period": "Jan. 2026 - Avr. 2026",
-        "duration": "4 mois",
-        "title": "Développeur Back-end",
-        "company": "Monstock",
-        "type": "Stage",
-        "description": [
-          "Développement et maintenance d'API REST en Symfony",
-          "Identification et résolution de bugs sur une codebase complexe",
-          "Collaboration quotidienne : revues de code, tickets, priorisation"
-        ],
-        "techs": ["Symfony", "PHP", "API REST"]
-      },
-      {
-        "period": "Avr. 2025 - Juin 2025",
-        "duration": "3 mois",
-        "title": "Développeur Web",
-        "company": "DSI Univ. Paris-Saclay",
-        "type": "Stage",
-        "description": [
-          "Développement front-end de l'annuaire universitaire en React",
-          "Wireframing, prototypage et design UI/UX",
-          "Respect des normes d'accessibilité et d'internationalisation"
-        ],
-        "techs": ["React", "UI/UX", "Accessibilité"]
-      }
-    ],
-    "education": [
-      {
-        "period": "2026 - 2029",
-        "title": "Cycle ingénieur Informatique",
-        "school": "Efrei",
-        "desc": "Majeure Logiciels et Systèmes d'information, en alternance."
-      },
-      {
-        "period": "2023 - 2026",
-        "title": "BUT Informatique",
-        "school": "IUT de Reims",
-        "desc": "Développement, bases de données, réseau et gestion de projet."
-      },
-      {
-        "period": "2023",
-        "title": "Baccalauréat général",
-        "school": "Mention Bien",
-        "desc": "Spécialités : Mathématiques, Informatique. Option : Mathématiques Expertes"
-      }
-    ]
-  },
-  "contact": {
-    "title": "Contact",
-    "cta_title": "Travaillons ensemble",
-    "cta_desc_start": "Je suis à la recherche d'une",
-    "cta_desc_strong": "alternance en développement full-stack en région parisienne",
-    "cta_desc_end": "pour la période 2026-2029, dans le cadre de mon cycle ingénieur à l'Efrei (majeure Logiciels et Systèmes d'information). Je suis également disponible pour des projets ponctuels.",
-    "send_email": "M'envoyer un email",
-    "website": "Site web",
-    "hint": "Astuce : appuyez sur",
-    "hint_touch": "Astuce : le bouton en bas à droite inverse la gravité des particules.",
-    "hint_end": "pour inverser la gravité des particules"
-  },
-  "footer": {
-    "rights": "Tous droits réservés.",
-    "made_with": "Créé avec React, TypeScript & ❤️"
-  },
-  "gravity": {
-    "normal": "normale",
-    "reversed": "inversée",
-    "label_prefix": "Gravité"
   },
   "demos": {
     "cardina": {
@@ -232,5 +114,65 @@
       "many_stops": "{n} arrêts",
       "arrived": "Vous êtes à {station}"
     }
+  },
+  "path": {
+    "title": "Parcours",
+    "items": [
+      {
+        "title": "Développeur full-stack",
+        "place": "Eurekles",
+        "period": "Depuis octobre 2026, et le plus loin possible",
+        "desc": "Alternance. Développement full-stack chez un courtier en énergie."
+      },
+      {
+        "title": "Cycle ingénieur informatique",
+        "place": "Efrei",
+        "period": "2026 à 2029",
+        "desc": "Majeure Logiciels et Systèmes d'information, en alternance."
+      },
+      {
+        "title": "Développeur back-end",
+        "place": "Monstock",
+        "period": "Janvier à avril 2026",
+        "desc": "Stage. API REST en Symfony, corrections sur une grosse base de code, revues et tickets au quotidien."
+      },
+      {
+        "title": "Développeur web",
+        "place": "DSI de l'Université Paris-Saclay",
+        "period": "Avril à juin 2025",
+        "desc": "Stage. Refonte complète et optimisation du front de l'annuaire de l'université, en React : wireframes, maquettes, accessibilité et internationalisation."
+      },
+      {
+        "title": "BUT Informatique",
+        "place": "IUT de Reims",
+        "period": "2023 à 2026",
+        "desc": "Développement, bases de données, réseau et gestion de projet, après un bac général mention Bien."
+      }
+    ]
+  },
+  "about": {
+    "tools_title": "Ce que j'utilise",
+    "tools": [
+      {
+        "label": "Front",
+        "items": "React, TypeScript, Next.js, Tailwind CSS, React Native, Flutter"
+      },
+      {
+        "label": "Back",
+        "items": "Symfony, PHP, Node.js, Python, SQL, MongoDB"
+      },
+      { "label": "Système", "items": "Rust, Docker, Linux, CI/CD, Grafana" }
+    ],
+    "home_title": "Chez moi, ça tourne aussi",
+    "home": "J'administre mon VPS avec un panel Pterodactyl pour des serveurs de jeux, un NAS sous TrueNAS, une supervision Grafana et des modèles de langage en local avec Ollama. Avant ça, il y a eu des rigs de minage et un bot sur Raspberry Pi qui guettait les promotions Uber Eats.",
+    "off_title": "Loin du code",
+    "off": "Je compose au synthé, je filme et je monte des vidéos, et je suis bénévole chez Solectro pour Festy'Chant."
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Une question sur un projet, une mission ponctuelle ou juste envie de parler synthés ?",
+    "copy": "Copier l'adresse",
+    "copied": "Adresse copiée",
+    "location": "Île-de-France"
   }
 }
