@@ -22,6 +22,9 @@ if (posthogKey) {
     // The proxy only carries ingestion, so the toolbar and the "view in
     // PostHog" links still need the real host.
     ui_host: 'https://eu.posthog.com',
+    // Every project on *.maxencepzt.fr has its own PostHog project, so a
+    // cookie on .maxencepzt.fr links nothing and only leaks to sibling sites.
+    cross_subdomain_cookie: false,
     person_profiles: 'identified_only',
     autocapture: true,
     // One page view per load, captured by posthog-js itself. The navbar used
