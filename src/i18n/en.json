@@ -190,5 +190,16 @@
     "normal": "normal",
     "reversed": "reversed",
     "label_prefix": "Gravity"
+  },
+  "demos": {
+    "cardina": {
+      "label": "Cardina demo",
+      "hint": "Click a cardinality and the SQL rewrites itself.",
+      "cardinality": "Cardinality on the {entity} side: {value}. Change it.",
+      "rule_join": "Many on both sides: the association becomes a table holding both keys.",
+      "rule_fk": "Only one {target} per {owner}: the key of {target} moves into {owner}.",
+      "rule_one": "Only one on each side: the key moves into {owner}, with a UNIQUE constraint.",
+      "nullable": "The minimum is 0, so the column accepts NULL."
+    }
   }
 }

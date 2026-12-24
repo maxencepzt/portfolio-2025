@@ -190,5 +190,16 @@
     "normal": "normale",
     "reversed": "inversée",
     "label_prefix": "Gravité"
+  },
+  "demos": {
+    "cardina": {
+      "label": "Démo de Cardina",
+      "hint": "Cliquez sur une cardinalité, le SQL se réécrit.",
+      "cardinality": "Cardinalité côté {entity} : {value}. Changer.",
+      "rule_join": "Plusieurs des deux côtés : l'association devient une table, avec les deux clés.",
+      "rule_fk": "Un seul {target} par {owner} : la clé de {target} migre dans {owner}.",
+      "rule_one": "Un seul de chaque côté : la clé migre dans {owner}, avec une contrainte UNIQUE.",
+      "nullable": "Le minimum est 0, donc la colonne accepte NULL."
+    }
   }
 }
