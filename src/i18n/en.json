@@ -1,194 +1,178 @@
 {
   "nav": {
-    "home": "Home",
-    "about": "About",
+    "label": "Main navigation",
     "projects": "Projects",
-    "experience": "Journey",
-    "contact": "Contact"
+    "path": "Path",
+    "contact": "Contact",
+    "switch_language": "Français",
+    "skip": "Skip to content"
   },
   "hero": {
-    "subtitle": "Full-Stack Developer · AI Enthusiast",
-    "bio": "Computer Science graduate (BUT Informatique). I build with React and Symfony, run my own servers and work with local AI models. Looking for a full-stack work-study position for my engineering degree at Efrei.",
-    "cta_projects": "View my projects",
-    "cta_contact": "Get in touch"
-  },
-  "about": {
-    "title": "About",
-    "who_title": "Who am I",
-    "who_subtitle": "Full-stack developer & self-taught",
-    "bio_p1": "Computer Science graduate (BUT Informatique). The programme gave me the web development basics; the rest comes from a constant need to",
-    "bio_do": "\"build\"",
-    "bio_p1_end": ". Self-taught, I deploy my own servers, explore local AI models with Ollama, and closely follow financial markets.",
-    "bio_p2_start": "I am currently looking for a",
-    "bio_p2_strong": "full-stack work-study position in the Paris region",
-    "bio_p2_end": "for my engineering degree at Efrei, majoring in Software and Information Systems.",
-    "based_in": "Based in",
-    "location": "Île-de-France",
-    "location_detail": "Paris Area (91) · Driving License",
-    "skills_devops": "DevOps & Tools",
-    "interests_title": "Interests",
-    "passions": [
-      {
-        "emoji": "🤖",
-        "label": "Artificial Intelligence",
-        "desc": "Keeping up with generative AI, local models with Ollama"
-      },
-      {
-        "emoji": "🎵",
-        "label": "Music",
-        "desc": "Solectro volunteer (Festy'Chant), synth composition"
-      },
-      {
-        "emoji": "🎬",
-        "label": "Video",
-        "desc": "Shooting and editing video, cinema"
-      },
-      {
-        "emoji": "📈",
-        "label": "Finance",
-        "desc": "Cryptocurrencies and traditional finance"
-      }
-    ]
+    "role": "Full-stack developer",
+    "intro": "Working at Eurekles while studying for an engineering degree at Efrei. On the side I build the tools I wish I had: a data modelling editor, an audio analyser in Rust, an alarm clock for the metro.",
+    "cta_projects": "Try my projects",
+    "cta_contact": "Write to me",
+    "sound_on": "Mute the letters",
+    "sound_off": "Turn on the sound of the letters"
   },
   "projects": {
     "title": "Projects",
-    "visit_site": "Visit site",
-    "items": [
+    "intro": "The first three can be played with right here, nothing to install.",
+    "visit": "Open",
+    "source": "Source code",
+    "cardina": {
+      "title": "Cardina",
+      "tagline": "Draw the model, the SQL follows.",
+      "description": "An editor for Merise data models and UML diagrams that runs in the browser, no account needed. It derives the relational schema and the SQL script, and explains the rule behind every table. The rules live in a pure TypeScript layer covered by more than 800 tests, and an MCP server opens them to AI assistants.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "React Flow",
+        "Zustand",
+        "Vitest",
+        "MCP"
+      ]
+    },
+    "auralis": {
+      "title": "Auralis",
+      "tagline": "See what my synths are playing.",
+      "description": "A desktop app in Rust that analyses sound in real time: spectrum, spectrogram, oscilloscope, tuner, LUFS and stereo image. The audio thread allocates nothing and takes no lock, and drawing runs on the GPU. Available for Windows, macOS and Linux.",
+      "stack": ["Rust", "wgpu", "WGSL", "egui", "cpal", "FFT"]
+    },
+    "somnibus": {
+      "title": "Somnibus",
+      "tagline": "Sleep on the metro, never miss your stop.",
+      "description": "A mobile app that rings or vibrates before the stop where you get off. GPS or the mobile network gives the position, native geofencing restarts the app if the system killed it, and a scheduled alarm is the last safety net. No account, no server.",
+      "stack": ["React Native", "Expo", "TypeScript", "Swift", "Kotlin"]
+    },
+    "more_title": "Also",
+    "more": [
       {
-        "title": "Cardina",
-        "description": "Online data modelling tool: you draw a conceptual model in French Merise notation and the app derives the relational schema, the SQL script and the UML class diagram, showing the mapping rule behind every table. Built for students learning Merise, with no install and no account. The derivation rules live in a pure TypeScript domain layer covered by 278 tests."
+        "title": "Treasurely",
+        "description": "Team treasure hunts in a PWA, with riddles to solve on location by QR code or GPS. Started with three classmates, continued on my own.",
+        "note": "Offline.",
+        "stack": "React, Redux Toolkit, Symfony, PWA"
       },
       {
         "title": "Caudy",
-        "description": "Showcase site for my own micro-business, still in development. Two services, web development and IT support, for companies and individuals across the Essonne area. Contact form built as a Server Action, plus local SEO."
+        "description": "My own micro-business. I design, build and host websites and apps for companies.",
+        "note": "",
+        "stack": "Next.js, TypeScript, Tailwind CSS"
       },
       {
-        "title": "Treasurely",
-        "description": "Progressive Web App (PWA) to create and join treasure hunts, usable offline: Redux state, a service worker and an application cache."
+        "title": "Mazes",
+        "description": "Generating perfect mazes (Sidewinder, Wilson, path merging), then finding the way out. University project.",
+        "note": "",
+        "stack": "Python, Jupyter"
       },
       {
-        "title": "Rusk Records",
-        "description": "Showcase website for an independent music label. Featuring artists, services and sounds."
-      },
-      {
-        "title": "Portfolio",
-        "description": "The site you are viewing. Bento layout, animated canvas background and an interactive particle system."
-      },
-      {
-        "title": "SAÉ Maze Solver",
-        "description": "University project: algorithmic maze solving with interactive visualization."
-      },
-      {
-        "title": "SAÉ Connect Four",
-        "description": "Connect Four game with artificial intelligence, first-year university project."
+        "title": "Connect Four",
+        "description": "Two players, or one against a computer that plays at random. My first university project.",
+        "note": "",
+        "stack": "Python, Pygame"
       }
     ]
   },
-  "experience": {
-    "title": "Journey",
-    "pro_title": "Work Experience",
-    "edu_title": "Education",
-    "autodidact_title": "Self-taught",
-    "autodidact_desc": "None of these projects were part of the curriculum.",
-    "autodidact_projects": [
+  "demos": {
+    "cardina": {
+      "label": "Cardina demo",
+      "hint": "Click a cardinality and the SQL rewrites itself.",
+      "cardinality": "Cardinality on the {entity} side: {value}. Change it.",
+      "rule_join": "Many on both sides: the association becomes a table holding both keys.",
+      "rule_fk": "Only one {target} per {owner}: the key of {target} moves into {owner}.",
+      "rule_one": "Only one on each side: the key moves into {owner}, with a UNIQUE constraint.",
+      "nullable": "The minimum is 0, so the column accepts NULL."
+    },
+    "auralis": {
+      "label": "Auralis demo",
+      "hint": "Drag across the spectrum to change the note.",
+      "frequency": "Frequency",
+      "waveform": "Waveform",
+      "sine": "Sine",
+      "saw": "Saw",
+      "square": "Square",
+      "listen": "Listen",
+      "stop": "Mute",
+      "note": "Note",
+      "cents": "cents",
+      "spectrum": "Spectrum",
+      "scope": "Oscilloscope"
+    },
+    "somnibus": {
+      "label": "Somnibus demo",
+      "hint": "Pick where to get off, then fall asleep.",
+      "destination": "I get off at",
+      "before": "Wake me up",
+      "stops": ["1 stop before", "2 stops before", "3 stops before"],
+      "start": "Start the trip",
+      "reset": "Start over",
+      "sleeping": "You can sleep",
+      "next": "Next stop: {station}",
+      "wake": "Wake up!",
+      "wake_detail": "Only {count} left before {station}.",
+      "one_stop": "1 stop",
+      "many_stops": "{n} stops",
+      "arrived": "You are at {station}"
+    }
+  },
+  "path": {
+    "title": "Path",
+    "items": [
       {
-        "title": "OpenClaw",
-        "desc": "Server deployment to run OpenClaw, a self-hosted open-source AI assistant."
+        "title": "Full-stack developer",
+        "place": "Eurekles",
+        "period": "Since October 2026, and as far as we can go",
+        "desc": "Work-study position. Full-stack development at an energy broker."
       },
       {
-        "title": "Mining rigs",
-        "desc": "Creation of several mining rigs. Mining farm management. Market analysis."
+        "title": "Engineering degree in computer science",
+        "place": "Efrei",
+        "period": "2026 to 2029",
+        "desc": "Majoring in Software and Information Systems, on a work-study programme."
       },
       {
-        "title": "Server management",
-        "desc": "Development of a management panel (Pterodactyl) on my VPS."
+        "title": "Back-end developer",
+        "place": "Monstock",
+        "period": "January to April 2026",
+        "desc": "Internship. REST API in Symfony, bug fixing on a large codebase, daily reviews and tickets."
       },
       {
-        "title": "Game server creation",
-        "desc": "Installation and configuration of servers for Minecraft, Garry's Mod, BeamMP, etc."
+        "title": "Web developer",
+        "place": "IT department, Université Paris-Saclay",
+        "period": "April to June 2025",
+        "desc": "Internship. Full redesign and optimisation of the university directory's front end in React: wireframes, mock-ups, accessibility and internationalisation."
       },
       {
-        "title": "NAS Build",
-        "desc": "Setup of a storage system using TrueNAS."
-      },
-      {
-        "title": "Raspberry Pi projects",
-        "desc": "Development of various projects, including an UberEats promotion analysis bot."
-      },
-      {
-        "title": "Monitoring interface",
-        "desc": "Creation of a performance tracking interface with Grafana."
-      }
-    ],
-    "autodidact_joke": "",
-    "jobs": [
-      {
-        "period": "Jan. 2026 - Apr. 2026",
-        "duration": "4 months",
-        "title": "Back-end Developer",
-        "company": "Monstock",
-        "type": "Internship",
-        "description": [
-          "Development and maintenance of REST APIs with Symfony",
-          "Bug identification and resolution on a complex codebase",
-          "Daily collaboration: code reviews, tickets, prioritization"
-        ],
-        "techs": ["Symfony", "PHP", "REST API"]
-      },
-      {
-        "period": "Apr. 2025 - Jun. 2025",
-        "duration": "3 months",
-        "title": "Web Developer",
-        "company": "DSI Univ. Paris-Saclay",
-        "type": "Internship",
-        "description": [
-          "Front-end development of the university directory in React",
-          "Wireframing, prototyping and UI/UX design",
-          "Compliance with accessibility and internationalization standards"
-        ],
-        "techs": ["React", "UI/UX", "Accessibility"]
-      }
-    ],
-    "education": [
-      {
-        "period": "2026 - 2029",
-        "title": "Computer Science Engineering degree",
-        "school": "Efrei",
-        "desc": "Software and Information Systems major, work-study programme."
-      },
-      {
-        "period": "2023 - 2026",
-        "title": "BUT Informatique",
-        "school": "IUT de Reims",
-        "desc": "Development, databases, networking and project management."
-      },
-      {
-        "period": "2023",
-        "title": "Baccalauréat, general track",
-        "school": "With Honours",
-        "desc": "Majors: Maths, IT, Expert Maths"
+        "title": "BUT Informatique (bachelor's level)",
+        "place": "IUT de Reims",
+        "period": "2023 to 2026",
+        "desc": "Development, databases, networking and project management, after a baccalauréat with honours."
       }
     ]
+  },
+  "about": {
+    "tools_title": "What I use",
+    "tools": [
+      {
+        "label": "Front",
+        "items": "React, TypeScript, Next.js, Tailwind CSS, React Native, Flutter"
+      },
+      {
+        "label": "Back",
+        "items": "Symfony, PHP, Node.js, Python, SQL, MongoDB"
+      },
+      { "label": "Systems", "items": "Rust, Docker, Linux, CI/CD, Grafana" }
+    ],
+    "home_title": "Things run at home too",
+    "home": "I look after my own VPS with a Pterodactyl panel for game servers, a TrueNAS box, Grafana monitoring and local language models with Ollama. Before that there were mining rigs and a Raspberry Pi bot that watched for Uber Eats deals.",
+    "off_title": "Away from code",
+    "off": "I write music on synths, shoot and edit video, and volunteer with Solectro for the Festy'Chant festival."
   },
   "contact": {
     "title": "Contact",
-    "cta_title": "Let's work together",
-    "cta_desc_start": "I am looking for a",
-    "cta_desc_strong": "full-stack work-study position in the Paris region",
-    "cta_desc_end": "for the 2026-2029 period, as part of my engineering degree at Efrei (Software and Information Systems major). I am also available for one-off projects.",
-    "send_email": "Send me an email",
-    "website": "Website",
-    "hint": "Tip: Press",
-    "hint_touch": "Tip: the button in the bottom right inverts particle gravity.",
-    "hint_end": "to invert particle gravity"
-  },
-  "footer": {
-    "rights": "All rights reserved.",
-    "made_with": "Built with React, TypeScript & ❤️"
-  },
-  "gravity": {
-    "normal": "normal",
-    "reversed": "reversed",
-    "label_prefix": "Gravity"
+    "lead": "A question about a project, a short assignment, or just want to talk synths?",
+    "copy": "Copy the address",
+    "copied": "Address copied",
+    "location": "Île-de-France"
   }
 }

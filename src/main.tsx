@@ -22,15 +22,18 @@ if (posthogKey) {
     // The proxy only carries ingestion, so the toolbar and the "view in
     // PostHog" links still need the real host.
     ui_host: 'https://eu.posthog.com',
+    // Every project on *.maxencepzt.fr has its own PostHog project, so a
+    // cookie on .maxencepzt.fr links nothing and only leaks to sibling sites.
+    cross_subdomain_cookie: false,
     person_profiles: 'identified_only',
-    autocapture: true,
-    // One page view per load, captured by posthog-js itself. The navbar used
-    // to emit a $pageview on every section change, which multiplied the count
-    // by the number of sections a visitor scrolled through and left bounce
-    // rate and session duration meaningless. Sections are tracked by
-    // section_viewed, which carries the section as a property.
-    // Safe to leave on: the navbar scrolls with window.scrollTo and never
-    // touches location.hash, so there is no navigation to capture twice.
+    // On top of what the PostHog project switches on: exceptions, web vitals,
+    // heatmaps and session replay.
+    autocapture: { capture_copied_text: true },
+    capture_dead_clicks: true,
+    // One page view per load, captured by posthog-js itself. Sections are
+    // tracked by section_viewed, which carries the section as a property.
+    // Safe with the nav's #anchors: `true` captures the load only, hash and
+    // history changes are not counted (that would be 'history_change').
     capture_pageview: true,
   });
 }
