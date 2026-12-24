@@ -200,6 +200,21 @@
       "rule_fk": "Only one {target} per {owner}: the key of {target} moves into {owner}.",
       "rule_one": "Only one on each side: the key moves into {owner}, with a UNIQUE constraint.",
       "nullable": "The minimum is 0, so the column accepts NULL."
+    },
+    "auralis": {
+      "label": "Auralis demo",
+      "hint": "Drag across the spectrum to change the note.",
+      "frequency": "Frequency",
+      "waveform": "Waveform",
+      "sine": "Sine",
+      "saw": "Saw",
+      "square": "Square",
+      "listen": "Listen",
+      "stop": "Mute",
+      "note": "Note",
+      "cents": "cents",
+      "spectrum": "Spectrum",
+      "scope": "Oscilloscope"
     }
   }
 }

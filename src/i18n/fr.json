@@ -200,6 +200,21 @@
       "rule_fk": "Un seul {target} par {owner} : la clé de {target} migre dans {owner}.",
       "rule_one": "Un seul de chaque côté : la clé migre dans {owner}, avec une contrainte UNIQUE.",
       "nullable": "Le minimum est 0, donc la colonne accepte NULL."
+    },
+    "auralis": {
+      "label": "Démo d'Auralis",
+      "hint": "Glissez dans le spectre pour changer la note.",
+      "frequency": "Fréquence",
+      "waveform": "Forme d'onde",
+      "sine": "Sinus",
+      "saw": "Scie",
+      "square": "Carré",
+      "listen": "Écouter",
+      "stop": "Couper",
+      "note": "Note",
+      "cents": "cents",
+      "spectrum": "Spectre",
+      "scope": "Oscilloscope"
     }
   }
 }
