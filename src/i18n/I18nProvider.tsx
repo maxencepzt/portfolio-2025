@@ -1,4 +1,5 @@
-import { useState, useEffect, ReactNode } from 'react';
+import { useState, useLayoutEffect, ReactNode } from 'react';
+import posthog from 'posthog-js';
 import fr from './fr.json';
 import en from './en.json';
 import { I18nContext } from './I18nContext';
@@ -24,8 +25,11 @@ export const I18nProvider = ({
 }) => {
   const [locale, setLocale] = useState<Locale>(initialLocale ?? detectLocale);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.documentElement.lang = locale;
+    // Goes with every event. A layout effect runs before the effects that
+    // send the first ones.
+    posthog.register({ locale });
   }, [locale]);
 
   const t = translations[locale];

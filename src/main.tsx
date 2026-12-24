@@ -26,7 +26,10 @@ if (posthogKey) {
     // cookie on .maxencepzt.fr links nothing and only leaks to sibling sites.
     cross_subdomain_cookie: false,
     person_profiles: 'identified_only',
-    autocapture: true,
+    // On top of what the PostHog project switches on: exceptions, web vitals,
+    // heatmaps and session replay.
+    autocapture: { capture_copied_text: true },
+    capture_dead_clicks: true,
     // One page view per load, captured by posthog-js itself. The navbar used
     // to emit a $pageview on every section change, which multiplied the count
     // by the number of sections a visitor scrolled through and left bounce
