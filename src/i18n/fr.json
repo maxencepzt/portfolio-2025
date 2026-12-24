@@ -215,6 +215,22 @@
       "cents": "cents",
       "spectrum": "Spectre",
       "scope": "Oscilloscope"
+    },
+    "somnibus": {
+      "label": "Démo de Somnibus",
+      "hint": "Choisissez où descendre, puis endormez-vous.",
+      "destination": "Je descends à",
+      "before": "Me réveiller",
+      "stops": ["1 arrêt avant", "2 arrêts avant", "3 arrêts avant"],
+      "start": "Lancer le trajet",
+      "reset": "Recommencer",
+      "sleeping": "Vous pouvez dormir",
+      "next": "Prochain arrêt : {station}",
+      "wake": "Debout !",
+      "wake_detail": "Plus que {count} avant {station}.",
+      "one_stop": "1 arrêt",
+      "many_stops": "{n} arrêts",
+      "arrived": "Vous êtes à {station}"
     }
   }
 }

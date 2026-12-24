@@ -215,6 +215,22 @@
       "cents": "cents",
       "spectrum": "Spectrum",
       "scope": "Oscilloscope"
+    },
+    "somnibus": {
+      "label": "Somnibus demo",
+      "hint": "Pick where to get off, then fall asleep.",
+      "destination": "I get off at",
+      "before": "Wake me up",
+      "stops": ["1 stop before", "2 stops before", "3 stops before"],
+      "start": "Start the trip",
+      "reset": "Start over",
+      "sleeping": "You can sleep",
+      "next": "Next stop: {station}",
+      "wake": "Wake up!",
+      "wake_detail": "Only {count} left before {station}.",
+      "one_stop": "1 stop",
+      "many_stops": "{n} stops",
+      "arrived": "You are at {station}"
     }
   }
 }
