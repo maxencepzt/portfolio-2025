@@ -9,7 +9,7 @@
   },
   "hero": {
     "role": "Apprenti ingénieur logiciel",
-    "intro": "En alternance chez Eurekles et en cycle ingénieur à l'Efrei. À côté, je construis les outils qui me manquent : un éditeur de MCD, un analyseur audio en Rust, un réveil pour le métro.",
+    "intro": "J'étudie à l'Efrei et je travaille en alternance chez Eurekles. J'ai aussi fait Cardina, un éditeur de MCD et de diagrammes UML en ligne, et Auralis, un analyseur audio en Rust.",
     "cta_projects": "Essayer mes projets",
     "cta_contact": "M'écrire",
     "sound_on": "Couper le son des lettres",
@@ -17,13 +17,13 @@
   },
   "projects": {
     "title": "Projets",
-    "intro": "Les trois premiers se manipulent ici même, sans rien installer.",
+    "intro": "Cardina, Auralis et Somnibus ont chacun une démo sur cette page.",
     "visit": "Ouvrir",
     "source": "Code source",
     "cardina": {
       "title": "Cardina",
-      "tagline": "On dessine le modèle, le SQL suit.",
-      "description": "Un éditeur de MCD Merise et de diagrammes UML dans le navigateur, sans compte. Il déduit le MLD et le script SQL en expliquant la règle appliquée à chaque table. Les règles vivent dans une couche TypeScript pure, couverte par plus de 800 tests, et un serveur MCP les ouvre aux assistants IA.",
+      "tagline": "Éditeur de MCD et de diagrammes UML",
+      "description": "Cardina génère le MLD et le script SQL à partir du MCD, et affiche la règle de Merise appliquée à chaque table. Il s'utilise dans le navigateur, sans compte. Le projet a plus de 800 tests et un serveur MCP pour les assistants IA.",
       "stack": [
         "Next.js",
         "TypeScript",
@@ -35,39 +35,39 @@
     },
     "auralis": {
       "title": "Auralis",
-      "tagline": "Voir ce que jouent mes synthés.",
-      "description": "Une application de bureau en Rust qui analyse le son en temps réel : spectre, spectrogramme, oscilloscope, accordeur, LUFS et image stéréo. Le thread audio n'alloue rien et ne prend aucun verrou, le dessin passe par le GPU. Disponible pour Windows, macOS et Linux.",
+      "tagline": "Analyseur audio en temps réel",
+      "description": "Application de bureau en Rust, pour Windows, macOS et Linux. Elle affiche le spectre, le spectrogramme, l'oscilloscope, les LUFS et l'image stéréo, fait accordeur, et peut enregistrer après coup les 30 dernières secondes. Le rendu se fait sur le GPU et le thread audio tourne sans allocation ni verrou.",
       "stack": ["Rust", "wgpu", "WGSL", "egui", "cpal", "FFT"]
     },
     "somnibus": {
       "title": "Somnibus",
-      "tagline": "Dormir dans le métro sans rater son arrêt.",
-      "description": "Une application mobile qui sonne ou vibre avant l'arrêt où l'on descend. Le GPS ou le réseau mobile donnent la position, le géorepérage natif relance l'app si le système l'a tuée, et une alarme programmée sert de dernier filet. Aucun compte, aucun serveur.",
+      "tagline": "Réveil pour le métro et le RER",
+      "description": "On choisit son arrêt et le téléphone sonne ou vibre un à trois arrêts avant. La position vient du GPS, ou du réseau mobile sous terre. Si le système ferme l'app, le géorepérage la relance, et une alarme de secours est programmée à l'heure estimée. C'est un prototype, sans compte ni serveur.",
       "stack": ["React Native", "Expo", "TypeScript", "Swift", "Kotlin"]
     },
     "more_title": "Et aussi",
     "more": [
       {
         "title": "Treasurely",
-        "description": "Des chasses au trésor en équipe dans une PWA, avec des énigmes à résoudre sur le terrain par QR code ou GPS. Commencé à quatre à l'IUT, poursuivi seul.",
-        "note": "Hors ligne.",
+        "description": "Application web de chasse au trésor en équipe. Les énigmes se résolvent sur place, avec un QR code ou le GPS. Projet commencé à quatre à l'IUT, que j'ai continué ensuite.",
+        "note": "Le site n'est plus en ligne.",
         "stack": "React, Redux Toolkit, Symfony, PWA"
       },
       {
         "title": "Caudy",
-        "description": "Ma micro-entreprise. Je conçois, développe et héberge des sites et des applications pour des entreprises.",
+        "description": "Ma micro-entreprise : création et hébergement de sites et d'applications web.",
         "note": "",
         "stack": "Next.js, TypeScript, Tailwind CSS"
       },
       {
         "title": "Labyrinthes",
-        "description": "Générer des labyrinthes parfaits (Sidewinder, Wilson, fusion de chemins), puis en sortir. Projet d'IUT.",
+        "description": "Génération de labyrinthes parfaits (Sidewinder, Wilson, fusion de chemins) et recherche de la sortie. Projet d'IUT en binôme.",
         "note": "",
         "stack": "Python, Jupyter"
       },
       {
         "title": "Puissance 4",
-        "description": "À deux, ou contre un ordinateur qui joue au hasard. Mon premier projet d'IUT.",
+        "description": "À deux joueurs ou contre l'ordinateur, qui joue au hasard. Mon premier projet d'IUT.",
         "note": "",
         "stack": "Python, Pygame"
       }
@@ -76,7 +76,7 @@
   "demos": {
     "cardina": {
       "label": "Démo de Cardina",
-      "hint": "Cliquez sur une cardinalité, le SQL se réécrit.",
+      "hint": "Cliquez sur une cardinalité pour modifier le SQL.",
       "cardinality": "Cardinalité côté {entity} : {value}. Changer.",
       "rule_join": "Plusieurs des deux côtés : l'association devient une table, avec les deux clés.",
       "rule_fk": "Un seul {target} par {owner} : la clé de {target} migre dans {owner}.",
@@ -85,7 +85,7 @@
     },
     "auralis": {
       "label": "Démo d'Auralis",
-      "hint": "Glissez dans le spectre pour changer la note.",
+      "hint": "Glissez sur le spectre pour changer la note.",
       "frequency": "Fréquence",
       "waveform": "Forme d'onde",
       "sine": "Sinus",
@@ -100,7 +100,7 @@
     },
     "somnibus": {
       "label": "Démo de Somnibus",
-      "hint": "Choisissez où descendre, puis endormez-vous.",
+      "hint": "Choisissez un arrêt et lancez le trajet.",
       "destination": "Je descends à",
       "before": "Me réveiller",
       "stops": ["1 arrêt avant", "2 arrêts avant", "3 arrêts avant"],
@@ -122,7 +122,7 @@
         "title": "Développeur full-stack",
         "place": "Eurekles",
         "period": "Depuis octobre 2026, et le plus loin possible",
-        "desc": "Alternance. Développement full-stack chez un courtier en énergie."
+        "desc": "Alternance chez un courtier en énergie."
       },
       {
         "title": "Cycle ingénieur informatique",
@@ -134,19 +134,19 @@
         "title": "Développeur back-end",
         "place": "Monstock",
         "period": "Janvier à avril 2026",
-        "desc": "Stage. API REST en Symfony, corrections sur une grosse base de code, revues et tickets au quotidien."
+        "desc": "Stage. Corrections de bugs, tickets et revues de code sur une API REST en Symfony."
       },
       {
         "title": "Développeur web",
         "place": "DSI de l'Université Paris-Saclay",
         "period": "Avril à juin 2025",
-        "desc": "Stage. Refonte complète et optimisation du front de l'annuaire de l'université, en React : wireframes, maquettes, accessibilité et internationalisation."
+        "desc": "Stage. Refonte complète et optimisation du front de l'annuaire de l'université, en React. J'ai aussi fait les wireframes, les maquettes, l'accessibilité et l'internationalisation."
       },
       {
         "title": "BUT Informatique",
         "place": "IUT de Reims",
         "period": "2023 à 2026",
-        "desc": "Développement, bases de données, réseau et gestion de projet, après un bac général mention Bien."
+        "desc": "Développement, bases de données, réseau et gestion de projet. Avant ça, bac général mention Bien."
       }
     ]
   },
@@ -163,14 +163,14 @@
       },
       { "label": "Système", "items": "Rust, Docker, Linux, CI/CD, Grafana" }
     ],
-    "home_title": "Chez moi, ça tourne aussi",
-    "home": "J'administre mon VPS avec un panel Pterodactyl pour des serveurs de jeux, un NAS sous TrueNAS, une supervision Grafana et des modèles de langage en local avec Ollama. Avant ça, il y a eu des rigs de minage et un bot sur Raspberry Pi qui guettait les promotions Uber Eats.",
-    "off_title": "Loin du code",
-    "off": "Je compose au synthé, je filme et je monte des vidéos, et je suis bénévole chez Solectro pour Festy'Chant."
+    "home_title": "Mes serveurs",
+    "home": "J'administre un VPS avec des serveurs de jeux (Pterodactyl), un NAS sous TrueNAS et une supervision Grafana. Je fais tourner des modèles de langage en local avec Ollama. J'ai aussi monté des rigs de minage et codé un bot sur Raspberry Pi qui surveillait les promos Uber Eats.",
+    "off_title": "Vidéo et musique",
+    "off": "Je suis bénévole chez Solectro, l'association qui organise Festy'Chant, un festival de musique gratuit à Pecqueuse, dans l'Essonne. Je filme tout le festival, et les images servent à promouvoir l'édition suivante. J'ai aussi fait l'image de clips pour The Red Studio, un studio d'enregistrement associatif, et je compose au synthé."
   },
   "contact": {
     "title": "Contact",
-    "lead": "Une question sur un projet, une mission ponctuelle ou juste envie de parler synthés ?",
+    "lead": "Pour une question ou une mission ponctuelle, le plus simple est de m'écrire par e-mail.",
     "copy": "Copier l'adresse",
     "copied": "Adresse copiée",
     "location": "Île-de-France"
