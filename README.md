@@ -2,7 +2,7 @@
 
 **[maxencepzt.fr](https://maxencepzt.fr)**, en français et en anglais.
 
-Une page unique où les projets se manipulent au lieu de se regarder en capture d'écran :
+Une seule page, avec trois projets à essayer directement dedans :
 
 - **le nom en ouverture** est un lettrage dessiné en code (`src/components/lettering`). Chaque lettre est un trait d'épaisseur constante dans une boîte élastique, elle s'étire sous le curseur et joue une note si le son est activé ;
 - **Cardina** : un MCD à deux entités dont le SQL se réécrit quand on change une cardinalité ;
